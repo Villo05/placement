@@ -26,6 +26,8 @@ type Result {
     point: Int!
     competition_id: ID!
     user_id: ID!
+
+    competition: Competition! @belongsTo
 }
 
 type Query {
